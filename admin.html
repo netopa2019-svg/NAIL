@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Painel Administrativo - Nanda</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h2>Painel da Nanda 💖</h2>
+
+<div class="card">
+    <h3>Horários por Dia</h3>
+    
+    <div id="diasConfig"></div>
+    
+    <button onclick="salvarConfig()" style="margin-top: 20px;">💾 Salvar Configuração</button>
+</div>
+
+<div class="card">
+    <h3>Agendamentos Realizados</h3>
+    <div id="stats" style="background: #f0f0f0; padding: 10px; border-radius: 6px; margin-bottom: 15px;">
+        Total de agendamentos: <strong id="total">0</strong>
+    </div>
+    <ul id="lista"></ul>
+</div>
+
+<button onclick="location.href='index.html'" style="max-width: 200px; margin: 20px auto; background: #666;">🚪 Logout</button>
+
+<script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@3/dist/build/index.min.js"></script>
+<script src="config.js"></script>
+<script src="script.js"></script>
+
+</body>
+</html>

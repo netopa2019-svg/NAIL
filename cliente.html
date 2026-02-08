@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Agendamento - Espaço Nail Designer</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h2>Agende seu horário 💅</h2>
+
+<div class="card">
+    <h3>Formulário de Agendamento</h3>
+    
+    <input id="nome" placeholder="Nome completo" autocomplete="name">
+    <input id="email" type="email" placeholder="Seu email" autocomplete="email">
+    <input id="telefone" placeholder="Telefone (11 9 XXXX-XXXX)" autocomplete="tel">
+
+    <label>Escolha o dia:</label>
+    <input type="date" id="data" onchange="mostrarHorariosDoDia()">
+
+    <label>Horários disponíveis:</label>
+    <select id="hora">
+        <option>Selecione um horário</option>
+    </select>
+
+    <input id="servico" placeholder="Serviço desejado (ex: Manicure, Pedicure)" autocomplete="off">
+    
+    <button onclick="agendar()">✨ Confirmar Agendamento</button>
+</div>
+
+<div id="mensagem" style="display:none; margin-top: 20px;"></div>
+
+<script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@3/dist/build/index.min.js"></script>
+<script src="config.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
